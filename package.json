@@ -1,0 +1,19 @@
+{
+  "name": "git-mcp-server",
+  "version": "0.1.0",
+  "description": "Unified MCP server for git provider integration (Bitbucket, GitHub, GitLab, Jira)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "npx tsc",
+    "check": "npx tsc --noEmit",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}
