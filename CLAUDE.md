@@ -1,5 +1,16 @@
 # Git MCP Server — Claude Code Instructions
 
+## Work Tracking (CRITICAL)
+
+This project is tracked in WCP namespace `GIT`.
+
+**When the user asks "where are we", "status", "what's next", or starts a new session:** immediately call `wcp_list` with namespace `GIT` and `wcp_get` on active items to load current state. Do this BEFORE responding.
+
+- `wcp_list` with namespace `GIT` — see all work items and their status
+- `wcp_get` on active items — full context, body, and activity log
+- `wcp_comment` — log session progress before ending a session
+- `wcp_update` — change item status as work progresses
+
 ## Quick Reference
 
 - **Build:** `npx tsc`
